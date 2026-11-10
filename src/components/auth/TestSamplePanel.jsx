@@ -45,11 +45,13 @@ const TestSamplePanel = ({ formIsEmpty, onApply, demo = false }) => {
   }, []);
 
   useEffect(() => {
-    if (samples.length > 0 && formIsEmpty && !autoApplied.current) {
+    // Keep ADMIN's form empty so they can create a new project immediately.
+    // The demo account starts with the first prepared sample for a guided flow.
+    if (demo && samples.length > 0 && formIsEmpty && !autoApplied.current) {
       autoApplied.current = true;
       apply(samples[0]);
     }
-  }, [samples, formIsEmpty, apply]);
+  }, [demo, samples, formIsEmpty, apply]);
 
   if (samples.length === 0 && !status) return null;
 

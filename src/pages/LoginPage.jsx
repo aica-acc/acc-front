@@ -58,11 +58,10 @@ const LoginPage = () => {
   };
 
   return (
-    <div className="min-h-screen bg-neutral-900">
+    <div className="min-h-screen bg-neutral-900 px-4 pt-36 sm:pt-44">
       <Header />
       <div
         className="max-w-md mx-auto bg-gray-800 border border-gray-700 p-8 rounded-2xl shadow-lg"
-        style={{ marginTop: "140px" }}
       >
         <h2 className="text-3xl font-semibold mb-2 text-center text-white">
           {mode === "login" ? "로그인" : "회원가입"}
