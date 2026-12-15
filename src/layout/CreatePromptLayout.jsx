@@ -140,6 +140,7 @@ const CreatePromptLayout = () => {
                       return (
                         <button
                           key={sub.key}
+                          data-tour={sub.key === "mascort" ? "mascot-nav" : undefined}
                           onClick={handleClick}
                           className={`block w-full text-left px-3 py-1.5 text-sm rounded-md transition font-bold ${
                             location.pathname.includes(sub.path)

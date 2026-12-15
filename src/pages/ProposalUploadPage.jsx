@@ -97,7 +97,7 @@ const ProposalUploadPage = () => {
     file !== null;
 
   return (
-    <div className="max-w-4xl mx-auto mt-32 bg-gray-800 border border-gray-700 p-8 rounded-2xl shadow-lg" style={{ marginTop: '128px' }}>
+    <div data-tour="upload-form" className="max-w-4xl mx-auto mt-32 bg-gray-800 border border-gray-700 p-8 rounded-2xl shadow-lg" style={{ marginTop: '128px' }}>
       {canUseTestTools && <TestSamplePanel formIsEmpty={formIsEmpty} onApply={applySample} demo={demo} />}
 
       <h2 className="text-3xl font-semibold mb-3 text-center text-white">기획서 업로드</h2>

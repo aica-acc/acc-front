@@ -41,7 +41,7 @@ export default function DerivativePicker({
   };
 
   return (
-    <aside className="w-64 shrink-0 h-full flex flex-col rounded-xl bg-gray-800/80 border border-gray-700">
+    <aside data-tour="derivative-panel" className="w-64 shrink-0 h-full flex flex-col rounded-xl bg-gray-800/80 border border-gray-700">
       <div className="px-4 pt-4 pb-3 border-b border-gray-700">
         <h3 className="text-sm font-bold text-white">만들 파생물</h3>
         <p className="mt-1 text-xs text-gray-400">

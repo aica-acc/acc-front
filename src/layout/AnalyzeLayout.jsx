@@ -94,6 +94,7 @@ export default function AnalyzeLayout() {
                     {proposalSubItems.map((sub) => (
                       <button
                         key={sub.key}
+                        data-tour={sub.key === "theme" ? "trend-nav" : undefined}
                         onClick={() => navigate(sub.path)}
                         className={`block w-full text-left px-3 py-1.5 text-sm rounded-md transition font-bold ${
                           location.pathname === sub.path
