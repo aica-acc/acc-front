@@ -143,7 +143,7 @@ export default function WorkflowGuide() {
               <rect key={index} x={box.left - 5} y={box.top - 5} width={box.width + 10} height={box.height + 10} rx="12" fill="none" stroke="#fcd34d" strokeWidth="2" pointerEvents="none" />
             ))}
           </svg>
-          <section className="pointer-events-auto fixed bottom-6 left-1/2 w-[min(92vw,560px)] -translate-x-1/2 rounded-2xl border border-white/15 bg-slate-900/90 p-5 text-white shadow-2xl backdrop-blur-xl">
+          <section className="pointer-events-auto fixed bottom-6 left-1/2 z-[110] w-[min(92vw,560px)] -translate-x-1/2 rounded-2xl border border-slate-600 bg-[#0b1220] p-5 text-white shadow-[0_20px_70px_rgba(0,0,0,.75)]">
             <div className="flex items-start justify-between gap-4">
               <div>
                 <p className="text-lg font-bold text-amber-200">{guide.title}</p>
