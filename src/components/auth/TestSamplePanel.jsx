@@ -56,7 +56,7 @@ const TestSamplePanel = ({ formIsEmpty, onApply, demo = false }) => {
   if (samples.length === 0 && !status) return null;
 
   return (
-    <div className="mb-8 p-4 rounded-xl border border-indigo-500/50 bg-indigo-500/10">
+    <div data-tour="sample-picker" className="mb-8 p-4 rounded-xl border border-indigo-500/50 bg-indigo-500/10">
       <div className="flex items-center gap-3 mb-2">
         {!demo && <span className="px-2 py-0.5 text-xs font-bold rounded bg-indigo-500 text-white">TEST</span>}
         <span className="text-indigo-200 font-medium">

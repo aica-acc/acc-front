@@ -215,6 +215,7 @@ const ProposalUploadPage = () => {
 
       {/* 분석 시작하기 */}
       <button
+        data-tour="upload-start"
         className={`w-full py-4 rounded-lg font-semibold text-lg transition ${
           isFormValid
             ? "bg-yellow-300 hover:bg-yellow-400 text-black"

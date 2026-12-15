@@ -5,6 +5,7 @@ import './App.css'
 import MainLayout from "./layout/MainLayout";
 import JobNotifier from "./components/job/JobNotifier";
 import ApiNotice from "./components/notice/ApiNotice";
+import WorkflowGuide from "./components/onboarding/WorkflowGuide";
 
 
 function App() {
@@ -22,6 +23,7 @@ function App() {
       <JobNotifier />
       {/* 데모 계정 제한 / 크레딧 부족 안내 */}
       <ApiNotice />
+      <WorkflowGuide />
       </>
   )
 }

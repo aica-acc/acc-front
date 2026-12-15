@@ -179,6 +179,7 @@ const AnalyzeProposalListPage = () => {
 
       <div className="flex justify-end mt-8">
         <button
+          data-tour="proposal-save"
           onClick={handleSave}
           className="px-6 py-3 bg-yellow-300 hover:bg-yellow-400 text-black font-semibold rounded-lg transition"
         >

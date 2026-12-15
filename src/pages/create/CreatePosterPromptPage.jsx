@@ -346,6 +346,7 @@ export default function CreatePosterPromptPage() {
       <div className="relative flex-1 min-w-0 flex flex-col items-center justify-center h-full gap-4">
         {/* 우측 상단 선택하기 버튼 및 체크 표시 */}
         <BaseSelectButton
+          tourTarget="poster-select"
           isSelected={isSelected}
           hasUploadedImage={hasUploadedImage}
           onSelect={handleSelectImage}

@@ -35,6 +35,7 @@ const AnalyzeButton = ({ label = "각 홍보물 프롬프트 생성하기" }) =>
   return (
     <div className="flex justify-center mt-8 mb-8">
       <button
+        data-tour="insight-create"
         onClick={handleClick}
         className="
           bg-yellow-300 hover:bg-yellow-400 

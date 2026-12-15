@@ -414,6 +414,7 @@ const CreateUploadPage = () => {
 
       {/* 파생 만들기 버튼 */}
       <button
+        data-tour="derivative-submit"
         onClick={handleCreateDerivative}
         className="px-8 py-3 rounded-lg text-white font-semibold shadow-lg transition-all bg-yellow-500 hover:bg-yellow-600"
       >
