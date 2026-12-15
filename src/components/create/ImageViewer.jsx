@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
 import SkeletonImage from "../loding/SkeletonLoading";
 
 /**
@@ -16,8 +16,11 @@ const convertToPublicUrl = (path) => {
 // 파생물 선택은 상세 화면 오른쪽 DerivativePicker 가 맡는다. 이 컴포넌트는 이미지 표시와 확대만 한다
 export default function ImageViewer({ url, onClick }) {
   const publicUrl = convertToPublicUrl(url);
+  const previewUrl = publicUrl ? `${publicUrl}${publicUrl.includes("?") ? "&" : "?"}preview=true` : "";
   const [loading, setLoading] = useState(true);
   const [showModal, setShowModal] = useState(false);
+
+  useEffect(() => setLoading(true), [previewUrl]);
 
   const handleClick = () => {
     if (onClick) onClick();
@@ -47,9 +50,13 @@ export default function ImageViewer({ url, onClick }) {
 
         {/* 🔥 실제 이미지 */}
         <img
-          src={publicUrl}
+          src={previewUrl}
           alt="poster"
           onLoad={() => setLoading(false)}
+          onError={() => setLoading(false)}
+          loading="eager"
+          decoding="async"
+          fetchPriority="high"
           className={`
             max-w-full max-h-full object-contain transition-opacity duration-300
             ${loading ? "opacity-0" : "opacity-100"}
@@ -73,6 +80,7 @@ export default function ImageViewer({ url, onClick }) {
               src={publicUrl}
               className="max-h-[85vh] max-w-[85vw] rounded-xl shadow-xl object-contain"
               alt="poster-full"
+              decoding="async"
               onClick={(e) => e.stopPropagation()}
             />
           </div>
